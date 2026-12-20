@@ -134,7 +134,7 @@ h2{font-size:18px;margin:0 0 12px 4px}
     });
     countEl.textContent = `${total} / 7`;
     barEl.style.width = `${total/7*100}%`;
-    completeEl.classList.toggle('show', total === 6);
+    completeEl.classList.toggle('show', total === 7);
   }
   tasks.forEach((task,i) => task.addEventListener('click', () => {
     startTodayIfNeeded();
